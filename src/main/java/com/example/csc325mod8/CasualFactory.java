@@ -1,0 +1,16 @@
+package com.example.csc325mod8;
+
+public class CasualFactory implements GarmentFactory {
+
+    public Top createTop() {
+        return new CasualTop();
+    }
+
+    public Pants createPants() {
+        return new CasualPants();
+    }
+
+    public Shoes createShoes() {
+        return new CasualShoes();
+    }
+}
